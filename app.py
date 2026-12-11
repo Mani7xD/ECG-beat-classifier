@@ -9,6 +9,8 @@ Loads model.joblib (trained by python/ecg_classify.py), then either
 
 Educational demo only. Not a medical device.
 """
+from pathlib import Path
+
 import joblib
 import matplotlib.pyplot as plt
 import numpy as np
@@ -29,7 +31,7 @@ st.set_page_config(page_title="ECG Beat Classifier", page_icon="🫀", layout="w
 
 @st.cache_resource
 def load_model():
-    return joblib.load("model.joblib")
+    return joblib.load(Path(__file__).parent / "model.joblib")
 
 
 def beat_features(filt, samples):
