@@ -1,0 +1,102 @@
+{
+  "random_split": {
+    "accuracy": 90.88273195876289,
+    "sensitivity": 90.4639175257732,
+    "specificity": 91.30154639175258,
+    "precision": 91.22807017543859,
+    "balanced_accuracy": 90.88273195876289,
+    "TP": 1404,
+    "FN": 148,
+    "FP": 135,
+    "TN": 1417
+  },
+  "inter_patient_pooled": {
+    "accuracy": 84.12388291906365,
+    "sensitivity": 85.80819798917247,
+    "specificity": 83.73614634797704,
+    "precision": 54.844290657439444,
+    "balanced_accuracy": 84.77217216857476,
+    "TP": 4438,
+    "FN": 734,
+    "FP": 3654,
+    "TN": 18813
+  },
+  "inter_patient_folds": [
+    {
+      "test_records": [
+        "119",
+        "213"
+      ],
+      "accuracy": 59.01795949560565,
+      "sensitivity": 95.82542694497154,
+      "specificity": 49.73684210526316,
+      "precision": 32.46544519447123,
+      "balanced_accuracy": 72.78113452511734,
+      "TP": 1010,
+      "FN": 44,
+      "FP": 2101,
+      "TN": 2079
+    },
+    {
+      "test_records": [
+        "106",
+        "233"
+      ],
+      "accuracy": 91.04272834182673,
+      "sensitivity": 98.61111111111111,
+      "specificity": 88.26995179432244,
+      "precision": 75.48964745383324,
+      "balanced_accuracy": 93.44053145271678,
+      "TP": 1349,
+      "FN": 19,
+      "FP": 438,
+      "TN": 3296
+    },
+    {
+      "test_records": [
+        "101",
+        "103",
+        "203"
+      ],
+      "accuracy": 86.9162931906896,
+      "sensitivity": 98.67256637168141,
+      "specificity": 86.09435421500386,
+      "precision": 33.15985130111524,
+      "balanced_accuracy": 92.38346029334264,
+      "TP": 446,
+      "FN": 6,
+      "FP": 899,
+      "TN": 5566
+    },
+    {
+      "test_records": [
+        "100",
+        "208"
+      ],
+      "accuracy": 88.70164687859058,
+      "sensitivity": 58.285714285714285,
+      "specificity": 99.84301412872841,
+      "precision": 99.27007299270073,
+      "balanced_accuracy": 79.06436420722135,
+      "TP": 816,
+      "FN": 584,
+      "FP": 6,
+      "TN": 3816
+    },
+    {
+      "test_records": [
+        "105",
+        "200"
+      ],
+      "accuracy": 94.36483346243222,
+      "sensitivity": 90.97995545657017,
+      "specificity": 95.0773558368495,
+      "precision": 79.55209347614411,
+      "balanced_accuracy": 93.02865564670984,
+      "TP": 817,
+      "FN": 81,
+      "FP": 210,
+      "TN": 4056
+    }
+  ]
+}

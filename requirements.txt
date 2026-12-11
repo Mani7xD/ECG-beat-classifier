@@ -1,0 +1,8 @@
+streamlit
+wfdb
+numpy
+scipy
+pandas
+matplotlib
+joblib
+scikit-learn==1.6.1

@@ -1,0 +1,7 @@
+wfdb
+numpy
+scipy
+scikit-learn
+pandas
+matplotlib
+joblib
